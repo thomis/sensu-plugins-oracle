@@ -1,3 +1,14 @@
+## 0.16.2 - 2026-12-27
+
+Changed:
+- Ensure ruby 4.1.0 compatibility
+- Update Dependencies
+
+## 0.16.1 - 2026-10-01
+
+Changed:
+- Update Dependencies
+
 ## 0.16.0 - 2026-08-24
 
 Changed:

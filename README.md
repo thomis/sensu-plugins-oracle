@@ -50,6 +50,7 @@ This sensu plugin provides native Oracle instrumentation.
 
 Currently supported and tested ruby versions are:
 
+- 4.1 (EOL March 31 2030)
 - 4.0 (EOL March 31 2029)
 - 3.4 (EOL March 31 2028)
 - 3.3 (EOL March 31 2027)
